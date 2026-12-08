@@ -33,29 +33,29 @@ Both essential Week 3 modules were completed. The optional modules are outside t
 
 I reused my Kali Linux virtual machine from Week 1. John the Ripper and PDF2John were already installed. I installed Johnny and verified that all three tools were available.
 
-![Tool installation verification](PM1/screenshots/PM1-01-tools-installed.webp)
+![Tool installation verification](PM1/screenshots/PM1-01-tools-installed.png)
 
 ### 3.2 PDF hash extraction
 
 I used PDF2John to extract the password-verification data from the supplied encrypted PDF and saved it locally in a text file. The extracted data indicated PDF encryption revision 4, version 4 and a 128-bit key length.
 
-![PDF hash extraction](PM1/screenshots/PM1-02-hash-extraction.webp)
+![PDF hash extraction](PM1/screenshots/PM1-02-hash-extraction.png)
 
 ### 3.3 Password recovery with Johnny
 
 I opened the extracted hash file in Johnny, selected the PDF format and configured a wordlist-based recovery session. The RockYou wordlist was decompressed locally and used for the assigned exercise.
 
-![Johnny interface](PM1/screenshots/PM1-03-johnny-interface.webp)
+![Johnny interface](PM1/screenshots/PM1-03-johnny-interface.png)
 
 The recovery completed successfully. Johnny displayed **100% (1/1: 1 cracked, 0 left) [format=PDF]**.
 
-![Successful password recovery](PM1/screenshots/PM1-04-password-recovery.webp)
+![Successful password recovery](PM1/screenshots/PM1-04-password-recovery.png)
 
 ### 3.4 Verification and flag capture
 
 I entered the recovered password into the original training PDF. The document opened successfully and displayed the congratulations message and flag, confirming completion of the exercise.
 
-![Unlocked training PDF](PM1/screenshots/PM1-05-pdf-unlocked.webp)
+![Unlocked training PDF](PM1/screenshots/PM1-05-pdf-unlocked.png)
 
 ## 4. W3-PM2 — Password Cracking with Networkwalks Tools
 
@@ -71,19 +71,19 @@ I selected the PDF tab of the Networkwalks Hash Calculator and loaded the suppli
 | Encryption version | V4 |
 | Key length | 128 bits |
 
-![Networkwalks PDF hash extraction](PM2/screenshots/PM2-01-hash-extraction.webp)
+![Networkwalks PDF hash extraction](PM2/screenshots/PM2-01-hash-extraction.png)
 
 ### 4.2 Dictionary-based password recovery
 
 I used the Networkwalks Password Cracker with the extracted data. The tool reported a successful match after testing 91 of its 100 dictionary entries.
 
-![Successful dictionary recovery](PM2/screenshots/PM2-02-password-recovery.webp)
+![Successful dictionary recovery](PM2/screenshots/PM2-02-password-recovery.png)
 
 ### 4.3 Verification and flag capture
 
 I opened the original PM2 PDF using the recovered password. The congratulations page and flag confirmed successful access.
 
-![Unlocked PM2 training PDF](PM2/screenshots/PM2-03-pdf-unlocked.webp)
+![Unlocked PM2 training PDF](PM2/screenshots/PM2-03-pdf-unlocked.png)
 
 ## 5. Results summary
 
